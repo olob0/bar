@@ -1,0 +1,14 @@
+{
+  "name": "bar",
+  "owner": {
+    "name": "olob0"
+  },
+  "description": "bar: see your Claude Code context, usage limits and prompt cache at a glance",
+  "plugins": [
+    {
+      "name": "bar",
+      "source": "./",
+      "description": "Shows how much of your context window, 5-hour limit and weekly limit you've used, and when the prompt cache expires, in a small bar above the message box. Works in the terminal and in Claude Desktop."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "bar",
+  "version": "0.5.5",
+  "description": "Shows how much of your context window, 5-hour limit and weekly limit you've used, and when the prompt cache expires, in a small bar above the message box. Works in the terminal and in Claude Desktop.",
+  "author": {
+    "name": "olob0",
+    "url": "https://github.com/olob0"
+  },
+  "repository": "https://github.com/olob0/bar",
+  "keywords": [
+    "mod",
+    "context",
+    "rate-limits",
+    "prompt-cache",
+    "usage"
+  ],
+  "license": "MIT"
+}
